@@ -1,0 +1,11 @@
+Order_ID,Customer,Product,Category,Quantity,Price
+101,Rahul,Laptop,Electronics,1,45000
+102,Amit,Mouse,Accessories,2,500
+103,Priya,Keyboard,Accessories,1,1200
+104,Sneha,Laptop,Electronics,1,45000
+105,Rahul,Mouse,Accessories,1,500
+106,Amit,Monitor,Electronics,1,12000
+107,Priya,Laptop,Electronics,1,45000
+108,Rohit,Keyboard,Accessories,2,1200
+109,Sneha,Mouse,Accessories,3,500
+110,Karan,Monitor,Electronics,1,12000
